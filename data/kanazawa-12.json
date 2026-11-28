@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "id": "kanazawa-12",
+  "date": "2026-11-29",
+  "dayNumber": 12,
+  "city": "Kanazawa",
+  "title": "Kanazawa — Kenroku-en, Higashi Chaya e goshuin opcionais",
+  "subtitle": "Kyoto → Tsuruga → Kanazawa → Ōmichō → Castelo → Kenroku-en → Higashi Chaya → iluminação noturna",
+  "intro": "Dia de mudança de Kyoto para Kanazawa. O roteiro principal permanece: chegada 11h01, almoço no Ōmichō, castelo (opcional), Kenroku-en, Higashi Chaya e iluminação noturna do jardim. Oyama Jinja, Kanazawa Jinja e Utasu Jinja foram acrescentados exclusivamente como paradas opcionais para goshuin; não atrasar os pontos principais para visitá-los.",
+  "hotel": "Hana Akari — Kanazawa",
+  "source": "https://app.notion.com/p/37b94e7781aa800d89cec02c7149d49d",
+  "dayInfo": {
+    "weather": {
+      "summary": "Conferir a previsão de Kanazawa para 29/11; o litoral do Mar do Japão pode ter chuva e vento no fim de novembro.",
+      "temperature": "Consultar temperatura horária em Kanazawa na manhã da saída.",
+      "rain": "Levar guarda-chuva compacto; jardins e ruas históricas são em grande parte ao ar livre.",
+      "tip": "Agasalho, calçado confortável e mochila leve para caminhar durante a tarde.",
+      "updatedAt": "2026-11-28",
+      "url": "https://www.jma.go.jp/bosai/forecast/"
+    },
+    "budget": {
+      "total": "¥5.000–9.000",
+      "unit": "por pessoa, sem passagens ferroviárias já pagas, hospedagem e compras; jantar premium não incluído",
+      "items": [
+        {
+          "label": "Ônibus urbano/táxis locais",
+          "amount": "¥500–1.500"
+        },
+        {
+          "label": "Kaisendon no Mercado Ōmichō",
+          "amount": "¥2.000–3.500"
+        },
+        {
+          "label": "Kenroku-en — ingresso diurno",
+          "amount": "¥320"
+        },
+        {
+          "label": "Café, doce com folha de ouro e lanches",
+          "amount": "¥700–1.500"
+        },
+        {
+          "label": "Jantar informal",
+          "amount": "¥2.000–3.500"
+        }
+      ],
+      "note": "Trem Kyoto–Kanazawa pago segundo a reserva do planejamento (¥15.440 o casal). Takuhaibin estimado à parte em cerca de ¥2.500–3.000 por mala; confirmar na recepção. Entrada à iluminação especial de Kenroku-en informada como gratuita, sujeita à confirmação no local. Eventuais goshuin não incluídos no orçamento; valores variam conforme o tipo e o santuário."
+    },
+    "suica": {
+      "recommended": "¥1.500 por pessoa",
+      "estimated": "Passeios centrais majoritariamente a pé; transporte urbano pode acrescentar ¥200–800 por pessoa.",
+      "buffer": "¥2.000 por pessoa",
+      "note": "Checar aceitação de Suica no ônibus específico antes de embarcar; também levar algum dinheiro em ienes."
+    },
+    "tips": [
+      "🎟️ Bilhetes JR-WEST: se ainda não foram retirados, usar máquina compatível na estação Kyoto com o cartão físico de compra e PIN; chegar com folga.",
+      "🚄 Thunderbird 9 Kyoto 09h09 → Tsuruga 10h03; Tsurugi 10 Tsuruga 10h18 → Kanazawa 11h01. Conexão de 15 minutos: sigam as placas do Hokuriku Shinkansen.",
+      "🧳 Conferir com a recepção do Agora Kyoto Karasuma se o despacho das malas ao remm plus Ginza em Tóquio pode ser entregue em 30/11. Guardar medicamentos, documentos e itens de uma noite na mochila.",
+      "🍣 No Mercado Ōmichō, procurar kaisendon com amaebi (camarão-doce), nodoguro e caranguejo da estação; comparar preços antes de pedir.",
+      "🍁 No Kenroku-en, procurar a lanterna Kotoji-tōrō e as cordas yukitsuri nos pinheiros.",
+      "🌙 O roteiro prevê iluminação especial do Kenroku-en em 29/11 das 18h às 21h; confirmar o evento e condições na data. Na visita da tarde, identificar onde será a reentrada.",
+      "🏮 Higashi Chaya é melhor ainda com luz natural e lojas abertas; por isso não atrasar a visita por atrações secundárias.",
+      "🛍️ Nagamachi e Casa Samurai Nomura ficam como bônus opcional, não como compromisso.",
+      "⛩️ Goshuin opcional: Oyama Jinja, entre Ōmichō e o castelo. Levar goshuinchō e algum dinheiro; se houver fila, pular.",
+      "⛩️ Goshuin opcional: Kanazawa Jinja, ao lado de Kenroku-en. Conferir balcão e disponibilidade; não sacrificar tempo no jardim.",
+      "⛩️ Goshuin bônus: Utasu Jinja, junto a Higashi Chaya. Só tentar se chegar durante atendimento; não há garantia de goshuin no horário.",
+      "📌 Os três são santuários xintoístas (jinja), não templos budistas."
+    ]
+  },
+  "notes": [
+    "Fonte-base: Notion KNZ Dia 12 (29/11). Horários de trens e dados de reserva transcritos do planejamento, não reconfirmados com a operadora.",
+    "Reordenação: transferimos Higashi Chaya para antes do anoitecer e reservamos a noite para a iluminação sazonal do Kenroku-en, mencionada na conversa anterior.",
+    "Nagamachi (bairro samurai) removido do fluxo principal por falta de margem; pode ser incluído apenas se sobrar tempo.",
+    "Evitar assumir que Hana Akari oferece jantar; confirmar condições da hospedagem.",
+    "A possibilidade de receber malas em Tóquio no dia 30/11 depende do horário de despacho e do serviço contratado.",
+    "Preços e horários comerciais são indicativos, não disponibilidade ou funcionamento em tempo real.",
+    "Atualização de 29/11: os santuários Oyama Jinja, Kanazawa Jinja e Utasu Jinja são acréscimos opcionais a pedido do viajante, não faziam parte do roteiro original.",
+    "Horários de atendimento e disponibilidade dos goshuin dependem de confirmação no local. As horas são janelas indicativas; não deslocar atrações essenciais por causa delas."
+  ],
+  "stops": [
+    {
+      "id": "bags",
+      "time": "06h45",
+      "end": "07h45",
+      "title": "Acordar, checkout e despacho das malas",
+      "kind": "Logística",
+      "priority": "essencial",
+      "context": "Separar malas grandes para envio direto ao remm plus Ginza em Tóquio, com entrega solicitada para 30/11.",
+      "observe": "Antes de entregar, confirmar aceitação, prazo, endereço e nome da reserva; guardar comprovantes. Deixar itens necessários para Kanazawa na bagagem de mão.",
+      "location": {
+        "query": "Agora Kyoto Karasuma Kyoto Japan",
+        "mode": "walking",
+        "from": "Agora Kyoto Karasuma Kyoto Japan"
+      },
+      "transport": "Recepção do hotel; confirmar taxa e data de entrega.",
+      "next": "Sair do hotel por volta das 07h50 para Kyoto Station."
+    },
+    {
+      "id": "kyoto-station",
+      "time": "07h50",
+      "end": "09h00",
+      "title": "Hotel → Kyoto Station e embarque",
+      "kind": "Transporte",
+      "priority": "essencial",
+      "context": "Chegar cedo para retirar passagens se necessário e localizar a plataforma do Thunderbird 9.",
+      "observe": "Se os bilhetes ainda não foram emitidos, procurar máquina JR-WEST compatível e usar cartão físico + PIN. Conferir carros e destino Tsuruga no painel.",
+      "location": {
+        "query": "Kyoto Station Kyoto Japan",
+        "mode": "transit",
+        "from": "Agora Kyoto Karasuma Kyoto Japan"
+      },
+      "transport": "Metrô Karasuma Line da estação Shijō até Kyoto ou táxi, conforme bagagem.",
+      "next": "Estar na plataforma com antecedência; trem sai às 09h09."
+    },
+    {
+      "id": "trains",
+      "time": "09h09",
+      "end": "11h01",
+      "title": "Thunderbird 9 + conexão Tsurugi 10",
+      "kind": "Trem",
+      "priority": "essencial",
+      "context": "Trecho reservado Kyoto 09h09 → Tsuruga 10h03; conexão Tsuruga 10h18 → Kanazawa 11h01.",
+      "observe": "Thunderbird: carro 8, 10C/10D. Tsurugi: carro 3, 10D/10E. Em Tsuruga, acompanhar sinalização de transferência ao Hokuriku Shinkansen; conexão de apenas 15 min.",
+      "location": {
+        "query": "Kanazawa Station Kanazawa Japan",
+        "mode": "transit",
+        "from": "Kyoto Station Kyoto Japan"
+      },
+      "transport": "Reserva JR-WEST Online n.º 48633, conforme planejamento; bilhetes já pagos.",
+      "next": "Na chegada, deixar a bagagem no hotel ou em armário, conforme facilidade."
+    },
+    {
+      "id": "hotel-drop",
+      "time": "11h05",
+      "end": "11h35",
+      "title": "Guardar bagagem — Hana Akari",
+      "kind": "Logística",
+      "priority": "importante",
+      "context": "Liberar as mãos antes de passear pela cidade.",
+      "observe": "Caso o hotel não guarde bagagem antes do check-in, utilizar coin locker na estação e ajustar o trajeto. Confirmar endereço do hotel no comprovante.",
+      "location": {
+        "query": "Hana Akari Kanazawa Japan",
+        "mode": "walking",
+        "from": "Kanazawa Station Kanazawa Japan"
+      },
+      "transport": "Preferir deslocamento eficiente; táxi é opção se a localização/chuva atrapalhar.",
+      "next": "Ir ao Mercado Ōmichō."
+    },
+    {
+      "id": "omicho",
+      "time": "11h45",
+      "end": "13h00",
+      "title": "Mercado Ōmichō — almoço de kaisendon",
+      "kind": "Gastronomia",
+      "priority": "essencial",
+      "context": "Explorar as bancas do mercado e fazer um almoço com frutos do mar locais.",
+      "observe": "Procurar amaebi (camarão-doce), nodoguro e caranguejo zuwaigani. Conferir valores antes de pedir; domingo algumas bancas podem operar em horário reduzido.",
+      "location": {
+        "query": "Omicho Market Kanazawa Japan",
+        "mode": "walking",
+        "from": "Hana Akari Kanazawa Japan"
+      },
+      "transport": "Ir andando ou de ônibus conforme o ponto real de partida.",
+      "next": "Seguir em direção ao Castelo de Kanazawa."
+    },
+    {
+      "id": "oyama-goshuin",
+      "time": "13h00",
+      "end": "13h20",
+      "title": "⛩️ Opcional: Oyama Jinja — goshuin",
+      "kind": "Santuário · goshuin",
+      "priority": "opcional",
+      "context": "Santuário junto à rota Ōmichō → Castelo, conhecido pelo portão de influências japonesa e ocidental e seus vitrais.",
+      "observe": "Verificar se há atendimento para goshuin e apresentar o goshuinchō. Se houver fila ou atraso no almoço, seguir direto ao castelo.",
+      "location": {
+        "query": "Oyama Shrine Kanazawa Japan",
+        "mode": "walking",
+        "from": "Omicho Market Kanazawa Japan"
+      },
+      "transport": "Aprox. 10–15 min a pé do mercado; ajustar tempo do castelo se necessário.",
+      "next": "Se houver tempo, seguir ao Castelo de Kanazawa."
+    },
+    {
+      "id": "castle",
+      "time": "13h15",
+      "end": "13h45",
+      "title": "Castelo de Kanazawa — exterior e jardins",
+      "kind": "História",
+      "priority": "opcional",
+      "context": "Ver as muralhas, portões e jardins do castelo sem gastar tempo com uma visita interna longa.",
+      "observe": "Se atrasar no mercado, cortar esta etapa sem prejuízo para as prioridades.",
+      "location": {
+        "query": "Kanazawa Castle Park Kanazawa Japan",
+        "mode": "walking",
+        "from": "Omicho Market Kanazawa Japan"
+      },
+      "transport": "Cerca de 15–20 min a pé, variando conforme a entrada.",
+      "next": "Avançar para Kenroku-en."
+    },
+    {
+      "id": "kanazawa-goshuin",
+      "time": "14h00",
+      "end": "14h15",
+      "title": "⛩️ Opcional: Kanazawa Jinja — goshuin",
+      "kind": "Santuário · goshuin",
+      "priority": "opcional",
+      "context": "Santuário próximo ao Kenroku-en, conhecido por variantes decorativas de goshuin.",
+      "observe": "Confirmar acesso ao escritório e se o goshuin desejado está disponível. Visita rápida; se isso ameaçar o Kenroku-en, pular.",
+      "location": {
+        "query": "Kanazawa Shrine Kanazawa Japan",
+        "mode": "walking",
+        "from": "Kanazawa Castle Park Kanazawa Japan"
+      },
+      "transport": "Próximo à extremidade sul do Kenroku-en; pode exigir desvio conforme o acesso escolhido.",
+      "next": "Entrar em Kenroku-en pela portaria mais conveniente."
+    },
+    {
+      "id": "kenroku-day",
+      "time": "14h00",
+      "end": "15h15",
+      "title": "Kenroku-en — visita durante o dia",
+      "kind": "Jardim",
+      "priority": "essencial",
+      "context": "Um dos três jardins tradicionais mais célebres do Japão, com vistas para lago, bordos e pinheiros.",
+      "observe": "Procurar Kotoji-tōrō, lago Kasumigaike e yukitsuri. Entrada diurna prevista de ¥320 por adulto.",
+      "location": {
+        "query": "Kenrokuen Garden Kanazawa Japan",
+        "mode": "walking",
+        "from": "Kanazawa Castle Park Kanazawa Japan"
+      },
+      "transport": "Entrar pelo acesso conveniente a partir do castelo.",
+      "next": "Seguir para Higashi Chaya enquanto ainda há luz."
+    },
+    {
+      "id": "higashi",
+      "time": "15h45",
+      "end": "17h15",
+      "title": "Higashi Chaya — casas de chá e artesanato",
+      "kind": "Bairro histórico",
+      "priority": "essencial",
+      "context": "Caminhar entre fachadas de madeira, lojas de folha de ouro e cafés tradicionais.",
+      "observe": "Experimentar doce ou sorvete com folha de ouro, observar casas de chá e fotografar as ruas antes do escurecer. Não deixar para após 18h: muitas lojas fecham.",
+      "location": {
+        "query": "Higashi Chaya District Kanazawa Japan",
+        "mode": "walking",
+        "from": "Kenrokuen Garden Kanazawa Japan"
+      },
+      "transport": "Aproximadamente 20–30 minutos a pé ou ônibus curto.",
+      "next": "Fazer café/lanche e retornar ao jardim iluminado."
+    },
+    {
+      "id": "utasu-goshuin",
+      "time": "16h30",
+      "end": "16h45",
+      "title": "⛩️ Bônus: Utasu Jinja — goshuin",
+      "kind": "Santuário · goshuin",
+      "priority": "opcional",
+      "context": "Santuário próximo às ruas de Higashi Chaya, opcional para a coleção de goshuin.",
+      "observe": "Não presumir que o balcão esteja aberto. Só visitar se ainda houver luz e não prejudicar a passagem por Higashi Chaya.",
+      "location": {
+        "query": "Utasu Shrine Kanazawa Japan",
+        "mode": "walking",
+        "from": "Higashi Chaya District Kanazawa Japan"
+      },
+      "transport": "Caminhada curta a partir de Higashi Chaya.",
+      "next": "Voltar ao bairro e preparar deslocamento para a iluminação de Kenroku-en."
+    },
+    {
+      "id": "kenroku-night",
+      "time": "18h00",
+      "end": "19h15",
+      "title": "Kenroku-en — iluminação especial de outono",
+      "kind": "Passeio noturno",
+      "priority": "destaque",
+      "context": "O roteiro prevê a última noite da iluminação de outono com jardins, reflexos e árvores iluminadas.",
+      "observe": "Evento indicado para 18h–21h, com entrada até 20h45 e acesso gratuito; confirmar no local. Não é obrigatório repetir toda a visita diurna: focar paisagens iluminadas.",
+      "location": {
+        "query": "Kenrokuen Garden Kanazawa Japan",
+        "mode": "walking",
+        "from": "Higashi Chaya District Kanazawa Japan"
+      },
+      "transport": "Retorno a pé ou transporte conforme cansaço e chuva.",
+      "next": "Jantar e retorno ao hotel."
+    },
+    {
+      "id": "dinner",
+      "time": "19h30",
+      "end": "21h00",
+      "title": "Jantar de Kanazawa e descanso",
+      "kind": "Gastronomia",
+      "priority": "importante",
+      "context": "Depois do jardim, experimentar cozinha local de Kaga ou escolher uma izakaya informal.",
+      "observe": "Se a hospedagem tiver jantar contratado, respeitar o horário definido. Sem reserva, procurar restaurante casual na região de Katamachi; conferir tempo e custo para voltar ao Hana Akari.",
+      "location": {
+        "query": "Katamachi Kanazawa Japan",
+        "mode": "walking",
+        "from": "Kenrokuen Garden Kanazawa Japan"
+      },
+      "transport": "A pé, ônibus ou táxi conforme disposição.",
+      "next": "Voltar ao hotel e preparar a saída para Tóquio no dia 30/11."
+    }
+  ]
+}

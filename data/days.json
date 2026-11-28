@@ -70,6 +70,13 @@
       "date": "2026-11-28",
       "label": "Dia 11 · Osaka (extra)",
       "subtitle": "Namba → Umeda → Shinsaibashi (mala e jantar) → Kyoto"
+    },
+    {
+      "id": "kanazawa-12",
+      "file": "kanazawa-12.json",
+      "date": "2026-11-29",
+      "label": "Dia 12 · Kanazawa",
+      "subtitle": "Kyoto → Tsuruga → Kanazawa → Ōmichō → Castelo → Kenroku-en → Higashi Chaya → iluminação noturna"
     }
   ]
 }
