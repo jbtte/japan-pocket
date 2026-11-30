@@ -77,6 +77,13 @@
       "date": "2026-11-29",
       "label": "Dia 12 · Kanazawa",
       "subtitle": "Kyoto → Tsuruga → Kanazawa → Ōmichō → Castelo → Kenroku-en → Higashi Chaya → iluminação noturna"
+    },
+    {
+      "id": "tokyo-13",
+      "file": "tokyo-13.json",
+      "date": "2026-11-30",
+      "label": "Dia 13 · Tóquio",
+      "subtitle": "Kanazawa → Tokyo Station → sushi em Ginza → remm plus Ginza → compras → Shinjuku opcional"
     }
   ]
 }

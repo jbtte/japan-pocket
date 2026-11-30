@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "tokyo-13",
+  "date": "2026-11-30",
+  "dayNumber": 13,
+  "city": "Tóquio",
+  "title": "Tóquio — Shinkansen, sushi em Ginza e última noite",
+  "subtitle": "Kanazawa → Tokyo Station → sushi em Ginza → remm plus Ginza → compras → Shinjuku opcional",
+  "intro": "Último deslocamento longo da viagem de Bodas de Cristal. Kagayaki 506 reservado às 09h07 com chegada à estação de Tóquio às 11h36. Almoço especial no Ginza Sushi Den, conforme reserva mencionada pelos viajantes; horário exato e tipo de assento precisam ser conferidos no comprovante (12h30 é somente referência). Depois check-in no remm plus Ginza, compras livres e possível passeio noturno por Shinjuku. Sushi Kyubey era plano anterior, mas ficou sem vaga.",
+  "hotel": "remm plus Ginza — Tóquio",
+  "source": "https://app.notion.com/p/37b94e7781aa80369b6ec345aa48bf25",
+  "dayInfo": {
+    "weather": {
+      "summary": "Consultar previsão de Tóquio hoje antes de embarcar; Ginza oferece compras cobertas caso chova.",
+      "temperature": "Conferir temperatura e sensação térmica por hora.",
+      "rain": "Levar guarda-chuva compacto, conforme previsão do dia.",
+      "tip": "Casaco para manhã em Kanazawa e deslocamentos noturnos em Tóquio.",
+      "updatedAt": "2026-11-30",
+      "url": "https://www.jma.go.jp/bosai/forecast/"
+    },
+    "budget": {
+      "total": "¥6.000–16.000",
+      "unit": "por pessoa; exclui Shinkansen e hospedagem já reservados, compras e eventual jantar sofisticado",
+      "items": [
+        {
+          "label": "Deslocamentos urbanos em Tóquio",
+          "amount": "¥400–1.000"
+        },
+        {
+          "label": "Almoço especial no Sushi Den",
+          "amount": "Confirmar valor da reserva; referência ampla ¥5.000–13.000"
+        },
+        {
+          "label": "Café e lanches",
+          "amount": "¥500–1.500"
+        },
+        {
+          "label": "Jantar casual",
+          "amount": "¥1.500–3.500"
+        }
+      ],
+      "note": "A referência anterior de ¥5.500–13.000 era para o Kyubey, não representa preço confirmado do Sushi Den. Reserva do Shinkansen consta como paga no planejamento (¥28.800 o casal). Verificar eventuais taxas e política do sushi reservado."
+    },
+    "suica": {
+      "recommended": "¥1.500 por pessoa",
+      "estimated": "Transporte urbano Tokyo Station → Ginza e deslocamentos opcionais, normalmente bem abaixo de ¥1.500.",
+      "buffer": "¥2.000 por pessoa",
+      "note": "Suica para JR/Metro; Kagayaki usa bilhete reservado próprio, não basta encostar Suica."
+    },
+    "tips": [
+      "🚄 Kagayaki 506: Kanazawa 09h07 → Tokyo 11h36; carro 2, assentos 10D e 10E.",
+      "🎫 Reserva do Shinkansen: JR-WEST Online n.º 46562, segundo planejamento. Se bilhetes ainda não foram retirados, buscar máquina compatível e levar cartão físico da compra + PIN, conferindo instruções do comprovante.",
+      "🍣 Sushi Den está reservado segundo conversa anterior, mas horário da mesa não foi confirmado; confirmar antes de escolher metrô/táxi e ordem das visitas.",
+      "🚕 Se almoço for logo após a chegada, pode compensar táxi de Tokyo Station a Ginza, conforme bagagem e tempo.",
+      "🧳 Malas grandes deveriam chegar ao remm plus Ginza por takkyubin em 30/11. Conferir entrega na recepção e comprovante de envio.",
+      "🛍️ Ginza Six e Itoya são sugestões flexíveis para presentes e últimas compras.",
+      "🌃 Omoide Yokocho em Shinjuku é opcional. Se preferirem noite tranquila, jantar perto do hotel.",
+      "✈️ Separar documentos, compras tax-free e bagagens para o próximo trecho da viagem."
+    ]
+  },
+  "notes": [
+    "Fonte-base: roteiro TKY Dia 13 do Notion; ajustado ao ocorrido: Kyubey sem disponibilidade e Sushi Den foi reservado.",
+    "A hora 12h30 do almoço é apenas referência do antigo roteiro, não confirmação da reserva do Sushi Den.",
+    "O roteiro do Notion menciona 14h como check-in; conferir política atual e reserva do remm plus Ginza.",
+    "Os valores de menu e transporte são estimativas, não preços ou disponibilidade confirmados.",
+    "Tarde e Shinjuku são flexíveis; priorizar almoço reservado e entrega das malas.",
+    "Não pressupor que os ingressos do Shinkansen já foram retirados; o bilhete pode exigir retirada na estação."
+  ],
+  "stops": [
+    {
+      "id": "checkout",
+      "time": "07h40",
+      "end": "08h05",
+      "title": "Café, checkout e bagagem no Hana Akari",
+      "kind": "Logística",
+      "priority": "essencial",
+      "context": "Encerrar a estadia em Kanazawa e chegar ao trem sem correria.",
+      "observe": "Conferir passaportes, cartão e bilhetes, comprovante do takkyubin e pertences; confirmar endereço do remm plus Ginza.",
+      "location": {
+        "query": "Hana Akari Kanazawa Japan",
+        "from": "Hana Akari Kanazawa Japan",
+        "mode": "walking"
+      },
+      "transport": "Sair do hotel de preferência até 08h05.",
+      "next": "Ir diretamente à estação Kanazawa."
+    },
+    {
+      "id": "station",
+      "time": "08h05",
+      "end": "09h00",
+      "title": "Hana Akari → Estação Kanazawa e embarque",
+      "kind": "Transporte",
+      "priority": "essencial",
+      "context": "Chegar cedo para localizar plataforma do Kagayaki 506 e retirar bilhetes se necessário.",
+      "observe": "Procurar JR Hokuriku Shinkansen, confirmar no painel KAGAYAKI 506 rumo a Tokyo, carro 2. Se precisa emitir, procurar terminal JR compatível com a reserva JR-WEST.",
+      "location": {
+        "query": "Kanazawa Station Kanazawa Japan",
+        "from": "Hana Akari Kanazawa Japan",
+        "mode": "transit"
+      },
+      "transport": "Táxi ou caminhada, conforme malas e condições. Estar na estação com folga.",
+      "next": "Embarcar no Kagayaki 506 às 09h07."
+    },
+    {
+      "id": "kagayaki",
+      "time": "09h07",
+      "end": "11h36",
+      "title": "Shinkansen Kagayaki 506 — Kanazawa → Tóquio",
+      "kind": "Shinkansen",
+      "priority": "essencial",
+      "context": "Viagem direta reservada no Hokuriku Shinkansen.",
+      "observe": "Carro 2, assentos 10D/10E; chegada Tokyo Station 11h36. Guardar bilhetes até completar as catracas de saída.",
+      "location": {
+        "query": "Tokyo Station Tokyo Japan",
+        "from": "Kanazawa Station Kanazawa Japan",
+        "mode": "transit"
+      },
+      "transport": "Reserva JR-WEST Online 46562 segundo planejamento; passagem já paga.",
+      "next": "Ir para Ginza e conferir horário do almoço."
+    },
+    {
+      "id": "ginza-transit",
+      "time": "11h36",
+      "end": "12h25",
+      "title": "Tokyo Station → Ginza",
+      "kind": "Transporte",
+      "priority": "essencial",
+      "context": "Deslocar-se à região de Ginza para o almoço especial.",
+      "observe": "Verificar horário EXATO da reserva antes de sair de Tokyo Station. Táxi pode ser mais simples com malas ou se o almoço estiver próximo; metrô também é possível.",
+      "location": {
+        "query": "Ginza Sushi Den GIRAC Ginza Tokyo Japan",
+        "from": "Tokyo Station Tokyo Japan",
+        "mode": "transit"
+      },
+      "transport": "Aproximadamente 15–35 min conforme modal, saída da estação e trânsito.",
+      "next": "Chegar ao Sushi Den com antecedência à reserva."
+    },
+    {
+      "id": "sushi-den",
+      "time": "12h30",
+      "end": "14h00",
+      "title": "Almoço reservado — Ginza Sushi Den",
+      "kind": "Gastronomia · sushi",
+      "priority": "essencial",
+      "context": "Experiência de sushi escolhida após não conseguirem disponibilidade no Sushi Kyubey.",
+      "observe": "ATENÇÃO: 12h30 é hora indicativa do roteiro anterior, não horário confirmado da reserva atual. Conferir confirmação, endereço GIRAC GINZA 11F, e se assento é balcão ou mesa.",
+      "location": {
+        "query": "Ginza Sushi Den GIRAC GINZA Tokyo Japan",
+        "from": "Tokyo Station Tokyo Japan",
+        "mode": "walking"
+      },
+      "transport": "GIRAC GINZA 11F, 6-13-9 Ginza, Chuo, Tokyo.",
+      "next": "Após o almoço, seguir ao remm plus Ginza."
+    },
+    {
+      "id": "remm",
+      "time": "14h15",
+      "end": "15h00",
+      "title": "Check-in no remm plus Ginza e conferir malas",
+      "kind": "Hospedagem",
+      "priority": "essencial",
+      "context": "Instalar-se na última hospedagem em Tóquio.",
+      "observe": "Perguntar sobre as malas enviadas de Kyoto e conferir etiqueta e recibo de entrega. Se ainda não chegaram, solicitar informação do rastreamento.",
+      "location": {
+        "query": "remm plus Ginza Tokyo Japan",
+        "from": "Ginza Sushi Den GIRAC GINZA Tokyo Japan",
+        "mode": "walking"
+      },
+      "transport": "Caminhada curta em Ginza, conferir trajeto exato.",
+      "next": "Escolher livremente lojas ou descansar."
+    },
+    {
+      "id": "ginza-six",
+      "time": "15h00",
+      "end": "16h15",
+      "title": "GINZA SIX — compras e passeio (opcional)",
+      "kind": "Shopping",
+      "priority": "opcional",
+      "context": "Shopping moderno, útil para presentes ou pausa em local coberto.",
+      "observe": "Passear sem compromisso; se o almoço atrasar, esta etapa pode ser removida.",
+      "location": {
+        "query": "GINZA SIX Tokyo Japan",
+        "from": "remm plus Ginza Tokyo Japan",
+        "mode": "walking"
+      },
+      "transport": "Caminhar pela região de Ginza.",
+      "next": "Se quiserem, visitar a papelaria Itoya."
+    },
+    {
+      "id": "itoya",
+      "time": "16h30",
+      "end": "18h00",
+      "title": "Ginza Itoya — papelaria japonesa (opcional)",
+      "kind": "Compras culturais",
+      "priority": "opcional",
+      "context": "Papelaria tradicional de vários andares, com cadernos, materiais de escrita e presentes.",
+      "observe": "Explorar áreas de papel japonês, canetas e itens interessantes para lembranças.",
+      "location": {
+        "query": "Ginza Itoya Tokyo Japan",
+        "from": "GINZA SIX Tokyo Japan",
+        "mode": "walking"
+      },
+      "transport": "A pé, seguindo a avenida principal de Ginza.",
+      "next": "Voltar ao hotel ou seguir ao passeio noturno em Shinjuku."
+    },
+    {
+      "id": "shinjuku",
+      "time": "19h00",
+      "end": "20h30",
+      "title": "Shinjuku — Omoide Yokocho (opcional)",
+      "kind": "Passeio noturno · gastronomia",
+      "priority": "opcional",
+      "context": "Becos iluminados por lanternas e pequenos restaurantes de yakitori, contraste com a Ginza sofisticada.",
+      "observe": "Opção apenas se estiverem dispostos. Golden Gai fica como extensão possível, não obrigação; verificar regra de entrada e couvert nos bares.",
+      "location": {
+        "query": "Omoide Yokocho Shinjuku Tokyo Japan",
+        "from": "Ginza Itoya Tokyo Japan",
+        "mode": "transit"
+      },
+      "transport": "Metrô/JR até Shinjuku, após confirmar trajeto mais conveniente.",
+      "next": "Jantar casual no local ou voltar para Ginza."
+    },
+    {
+      "id": "dinner",
+      "time": "20h30",
+      "end": "21h30",
+      "title": "Jantar leve e organização para a partida",
+      "kind": "Jantar · logística",
+      "priority": "recomendado",
+      "context": "Encerrar o dia sem outra refeição formal cara após o sushi especial.",
+      "observe": "Se estiverem em Ginza, escolher izakaya ou ramen simples; se estiverem em Shinjuku, yakitori. Conferir malas, documentos e horários do próximo deslocamento.",
+      "location": {
+        "query": "remm plus Ginza Tokyo Japan",
+        "from": "Omoide Yokocho Shinjuku Tokyo Japan",
+        "mode": "transit"
+      },
+      "transport": "Deslocamento conforme escolha de onde jantar.",
+      "next": "Voltar ao remm plus Ginza e descansar."
+    }
+  ]
+}
